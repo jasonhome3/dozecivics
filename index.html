@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light" data-track="required">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>社會人、社會事｜每週現場時事拆解</title>
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Running Editorial Ticker Strip -->
+  <div class="ticker-strip">
+    <div class="container ticker-inner">
+      <div class="ticker-left">
+        <span class="live-stamp">● ON DESK</span>
+        <span class="mono-text" id="tickerMeta">ISSUE NO.52 // WEEKLY BRIEFING</span>
+      </div>
+      <div class="ticker-right mono-text">
+        <span id="lastUpdatedTag">UPDATED 2026-12-23</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Masthead Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand" id="brandHomeBtn">
+        <img src="assets/logo.jpg" alt="社會人、社會事 Logo" class="brand-avatar" />
+        <div class="brand-text">
+          <span class="brand-title">社會人、社會事</span>
+          <span class="brand-sub mono-text">SOCIAL AFFAIRS DESK</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="主要導覽">
+        <button class="nav-pill active" data-view="feed">現場案件</button>
+        <button class="nav-pill" data-view="curriculum">議題檔案索引</button>
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="切換深色或淺色模式">
+          <span class="theme-icon" id="themeIcon">🌙</span>
+          <span id="themeLabel">深色模式</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Prominent Dual-Portal Switcher: 必修基礎區 vs. 選修進階專區 -->
+    <section class="track-portal" aria-label="切換必修基礎區與選修進階專區">
+      <div class="track-portal-label mono-text">SWITCH ZONE // 選擇你的進場入口</div>
+      <div class="track-portal-grid" id="trackTabs">
+        <!-- Populated by JS with two bold, unmistakable portal buttons -->
+      </div>
+    </section>
+
+    <!-- Bold Editorial Masthead Hero -->
+    <section class="masthead">
+      <div class="masthead-main">
+        <div class="masthead-kicker mono-text" id="heroKicker">WEEKLY REALITY BRIEFING // 必修基礎現場</div>
+        <h1 class="masthead-title">
+          <span id="heroHeadlineTop">這週的社會事，</span><br />
+          <span class="title-accent" id="heroHeadlineAccent">進場處理。</span>
+        </h1>
+        <div class="masthead-manifesto">
+          <p class="manifesto-lead">讀懂這個世界，從關注時事開始。</p>
+          <p class="masthead-lead">
+            課本裡的概念不是為了考試而存在，新聞裡的爭吵也不是別人的熱鬧。<br />
+            每週從獨立與國際媒體挑出最值得追的社會時事，剝開標題表象，直指背後運作的規則。有朝一日你會發現，那些吵翻天的社會議題早已與我們息息相關。更重要的是，背後的劇本，或許你其實早就學過。
+          </p>
+          <p class="manifesto-closer">
+            <span class="closer-sub">別只當滑過新聞的局外人。</span>
+            <span class="closer-mark">學好公民，也成為公民。</span>
+          </p>
+        </div>
+      </div>
+
+      <aside class="masthead-desk">
+        <div class="desk-header mono-text">
+          <span id="deskStatusTitle">CASE BRIEFING // 進場讀案方式</span>
+          <span class="desk-live-pill">WEEKLY × 4</span>
+        </div>
+        <ol class="desk-steps">
+          <li class="desk-step-item">
+            <span class="desk-step-num mono-text">01</span>
+            <div>
+              <strong>直擊原文出處</strong>
+              <span>嚴選獨立與國際媒體，不看農場標題</span>
+            </div>
+          </li>
+          <li class="desk-step-item">
+            <span class="desk-step-num mono-text">02</span>
+            <div>
+              <strong>掌握事件脈絡</strong>
+              <span>快速整理爭議焦點與關鍵背景</span>
+            </div>
+          </li>
+          <li class="desk-step-item">
+            <span class="desk-step-num mono-text">03</span>
+            <div>
+              <strong>拆解核心概念</strong>
+              <span>對照政、法、經、社背後運作規則</span>
+            </div>
+          </li>
+          <li class="desk-step-item">
+            <span class="desk-step-num mono-text">04</span>
+            <div>
+              <strong>帶走延伸思考</strong>
+              <span>從時事提問出發，練出自己的判斷</span>
+            </div>
+          </li>
+        </ol>
+        <div class="desk-scope-box">
+          <div class="desk-track-label mono-text">CURRENT ZONE // 目前所在專區</div>
+          <p class="track-hint" id="trackHint">
+            目前位於「必修基礎區」：從日常新聞拆解公民核心概念，適合高一高二與學測打底。
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Four Vivid Color-Blocked Domain Dossiers -->
+    <section class="domain-section" aria-label="四大主題色塊">
+      <div class="section-header-row">
+        <div class="section-title-stack">
+          <span class="section-index mono-text" id="sectorIndexLabel">01 / SELECT SECTOR</span>
+          <h2 class="section-kicker" id="sectorHeading">先選現場，再看門道</h2>
+        </div>
+        <button class="reset-domain-btn hidden" id="resetDomainBtn">全部領域 RESET ✕</button>
+      </div>
+
+      <div class="domain-grid" id="domainGrid">
+        <!-- 4 vivid color-blocked cards rendered by JS -->
+      </div>
+    </section>
+
+    <!-- VIEW 1: Main Feed & Archive -->
+    <div id="feedView">
+      <!-- Featured This Week (4 Cases: 1 per Domain) -->
+      <section class="featured-section" id="featuredSection">
+        <div class="section-header-row">
+          <div class="section-title-stack">
+            <span class="section-index mono-text">02 / THIS WEEK'S PICK</span>
+            <div class="title-inline">
+              <h2 class="section-kicker" id="currentWeekHeading">本週必看四案</h2>
+              <span class="stamp-hot mono-text" id="featuredStamp">NEW × 4 · 四大領域各 1 案</span>
+            </div>
+          </div>
+        </div>
+        <div class="featured-grid" id="featuredGrid">
+          <!-- Current week's 4 featured cards (1 per domain) -->
+        </div>
+      </section>
+
+      <!-- Archive Section -->
+      <section class="archive-section" id="archiveSection">
+        <div class="section-header-row">
+          <div class="section-title-stack">
+            <span class="section-index mono-text">03 / CASE ARCHIVE</span>
+            <h2 class="section-kicker" id="archiveHeading">歷週與經典事件存檔庫</h2>
+          </div>
+          <span class="result-count mono-text hidden" id="resultCount"></span>
+        </div>
+
+        <div class="filter-panel">
+          <div class="search-box">
+            <span class="search-tag mono-text">SEARCH</span>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="輸入關鍵字查案：特留分、升息、副署權、碳費、階級複製、憲法訴訟法..."
+              aria-label="搜尋事件"
+            />
+          </div>
+
+          <div class="filter-selects">
+            <select id="chapterFilter" aria-label="依對應主題篩選">
+              <option value="all">全部核心主題</option>
+            </select>
+
+            <select id="sourceFilter" aria-label="依媒體來源篩選">
+              <option value="all">全部媒體來源</option>
+            </select>
+
+            <select id="weekFilter" aria-label="依期數存檔篩選">
+              <option value="all">全部存檔期數</option>
+            </select>
+
+            <button class="clear-filters-btn" id="clearFiltersBtn">重設</button>
+          </div>
+        </div>
+
+        <!-- Quick Topic Chips when a domain is selected -->
+        <div class="chapter-chips-bar hidden" id="chapterChipsBar"></div>
+
+        <!-- Archive Cards Grid -->
+        <div class="archive-grid" id="archiveGrid">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-code mono-text">NO MATCH FOUND</div>
+          <h3>查無符合條件的社會事</h3>
+          <p>試著換個關鍵字，或點選下方按鈕回到全部案件總覽。</p>
+          <button class="btn-ink" id="emptyResetBtn">查看全部存檔</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- VIEW 2: Publisher-Agnostic Issue Index -->
+    <section id="curriculumView" class="curriculum-view hidden" aria-label="議題檔案索引">
+      <div class="section-header-row">
+        <div class="section-title-stack">
+          <span class="section-index mono-text" id="indexMetaLabel">INDEX / CROSS-EDITION TOPICS</span>
+          <h2 class="section-kicker" id="indexHeading">社會事核心議題索引（跨版本通用）</h2>
+        </div>
+        <span class="result-count mono-text">CLICK TO FILTER CASES</span>
+      </div>
+
+      <div class="volume-tabs" id="volumeTabs">
+        <!-- 政治 / 法律 / 經濟 / 社會 -->
+      </div>
+
+      <div class="curriculum-grid" id="curriculumGrid">
+        <!-- Topic cards rendered by JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div class="footer-brand">社會人、社會事 <span class="mono-text">SOCIAL AFFAIRS DESK</span></div>
+        <div class="footer-author">
+          <span>© 北市陽明高中 陳育舜教師</span>
+          <span class="footer-sep">｜</span>
+          <span>聯絡方式：<a href="mailto:t0949@ymsh.tp.edu.tw" class="footer-mail">t0949@ymsh.tp.edu.tw</a></span>
+        </div>
+        <p class="footer-note">
+          各篇報導著作權均歸原媒體所有；本站作為公民與社會教學與公共思辨推廣用途，僅提供事件拆解摘要、核心概念對照與延伸提問，並保留原文出處連結。
+        </p>
+      </div>
+      <div class="footer-domains">
+        <span class="dot-pill dot-politics">政治</span>
+        <span class="dot-pill dot-law">法律</span>
+        <span class="dot-pill dot-economics">經濟</span>
+        <span class="dot-pill dot-society">社會</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Dossier Reader Modal -->
+  <div class="modal-backdrop hidden" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-top-bar" id="modalTopBar">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button class="modal-close-btn" id="closeModalBtn" aria-label="關閉視窗">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- 4 structured sections rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
