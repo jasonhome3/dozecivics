@@ -41,12 +41,12 @@
     showToast._timer = setTimeout(() => toast.classList.add('hidden'), 2400);
   }
 
-  /* Theme Handling (Light / Dark Mode) */
+  /* Theme Handling (Default: Urban Night Dark Mode) */
   function applyTheme(theme) {
-    const mode = theme === 'dark' ? 'dark' : 'light';
+    const mode = theme === 'light' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', mode);
     try {
-      localStorage.setItem('social-affairs-theme', mode);
+      localStorage.setItem('dozecivics-theme-v2', mode);
     } catch (_) {}
     const icon = $('themeIcon');
     const label = $('themeLabel');
@@ -57,9 +57,9 @@
   }
 
   function initTheme() {
-    let saved = 'light';
+    let saved = 'dark';
     try {
-      saved = localStorage.getItem('social-affairs-theme') || 'light';
+      saved = localStorage.getItem('dozecivics-theme-v2') || 'dark';
     } catch (_) {}
     applyTheme(saved);
   }
