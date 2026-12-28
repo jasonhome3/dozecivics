@@ -326,7 +326,7 @@ window.__CIVICS_DATA__ = {
     "articles":  [
                      {
                          "id":  "elective-2026-w53-01",
-                         "weekLabel":  "選修精選｜2026 第53週（12/28–01/03）",
+                         "weekLabel":  "2026 第53週（12/28–01/03）",
                          "track":  "elective",
                          "domain":  "politics",
                          "chapterId":  "e2-ch02",
@@ -355,7 +355,7 @@ window.__CIVICS_DATA__ = {
                      },
                      {
                          "id":  "elective-2026-w53-02",
-                         "weekLabel":  "選修精選｜2026 第53週（12/28–01/03）",
+                         "weekLabel":  "2026 第53週（12/28–01/03）",
                          "track":  "elective",
                          "domain":  "law",
                          "chapterId":  "e2-ch06",
@@ -384,7 +384,7 @@ window.__CIVICS_DATA__ = {
                      },
                      {
                          "id":  "elective-2026-w53-03",
-                         "weekLabel":  "選修精選｜2026 第53週（12/28–01/03）",
+                         "weekLabel":  "2026 第53週（12/28–01/03）",
                          "track":  "elective",
                          "domain":  "economics",
                          "chapterId":  "e1-ch04",
@@ -413,7 +413,7 @@ window.__CIVICS_DATA__ = {
                      },
                      {
                          "id":  "elective-2026-w53-04",
-                         "weekLabel":  "選修精選｜2026 第53週（12/28–01/03）",
+                         "weekLabel":  "2026 第53週（12/28–01/03）",
                          "track":  "elective",
                          "domain":  "society",
                          "chapterId":  "e1-ch03",
@@ -1369,7 +1369,7 @@ window.__CIVICS_DATA__ = {
                      },
                      {
                          "id":  "elective-2026-w52-01",
-                         "weekLabel":  "選修精選｜2026 第52週",
+                         "weekLabel":  "2026 第52週（12/21–12/27）",
                          "isCurrentWeek":  false,
                          "track":  "elective",
                          "domain":  "economics",
@@ -1398,7 +1398,7 @@ window.__CIVICS_DATA__ = {
                      },
                      {
                          "id":  "elective-2026-w52-02",
-                         "weekLabel":  "選修精選｜2026 第52週",
+                         "weekLabel":  "2026 第52週（12/21–12/27）",
                          "isCurrentWeek":  false,
                          "track":  "elective",
                          "domain":  "society",
@@ -1485,7 +1485,7 @@ window.__CIVICS_DATA__ = {
                      },
                      {
                          "id":  "elective-pol-03",
-                         "weekLabel":  "選修精選｜2026 第52週",
+                         "weekLabel":  "2026 第52週（12/21–12/27）",
                          "isCurrentWeek":  false,
                          "track":  "elective",
                          "domain":  "politics",
@@ -1514,7 +1514,7 @@ window.__CIVICS_DATA__ = {
                      },
                      {
                          "id":  "elective-law-01",
-                         "weekLabel":  "選修精選｜2026 第52週",
+                         "weekLabel":  "2026 第52週（12/21–12/27）",
                          "isCurrentWeek":  false,
                          "track":  "elective",
                          "domain":  "law",

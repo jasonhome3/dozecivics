@@ -92,9 +92,10 @@
 
     if (window.location.protocol.startsWith('http')) {
       try {
+        const bust = `?t=${Date.now()}`;
         const [cRes, aRes] = await Promise.all([
-          fetch('data/curriculum.json', { cache: 'no-cache' }),
-          fetch('data/articles.json', { cache: 'no-cache' })
+          fetch(`data/curriculum.json${bust}`, { cache: 'no-store' }),
+          fetch(`data/articles.json${bust}`, { cache: 'no-store' })
         ]);
         if (cRes.ok && aRes.ok) {
           state.curriculum = await cRes.json();
@@ -171,6 +172,35 @@
     }
 
     const isElective = state.activeTrack === 'elective';
+    const manifestoEl = $('mastheadManifesto');
+    if (manifestoEl) {
+      manifestoEl.innerHTML = isElective
+        ? `
+          <p class="manifesto-lead">走進深水區，才看得見社會真正的樣貌。</p>
+          <p class="masthead-lead">
+            會點進這裡的你，多半是正在備戰的分科戰士。選修的內容確實比必修更難，也更抽象。從央行利率、總經波動、憲法訴訟，到階級流動與大國博弈，每一個概念都不再只有單純的標準答案，而是交織著利益、權力與代價的真實拉鋸。
+          </p>
+          <p class="masthead-lead">
+            但正因為它夠深，也才最貼近這個社會真實運作的樣子。每週把最硬核的選修概念，放回正在發生的社會現場拆解，讓你不只為了拿分而背誦，而是真正看懂這套世界運作的底層邏輯。
+          </p>
+          <p class="manifesto-closer">
+            <span class="closer-sub">這不只是一場分科的硬仗。</span>
+            <span class="closer-mark">讀懂選修，也讀懂真實世界。</span>
+          </p>
+        `
+        : `
+          <p class="manifesto-lead">讀懂這個世界，從關注時事開始。</p>
+          <p class="masthead-lead">
+            課本裡的概念不是為了考試而存在，新聞裡的爭吵也不是別人的熱鬧。<br />
+            每週從獨立與國際媒體挑出最值得追的社會時事，剝開標題表象，直指背後運作的規則。有朝一日你會發現，那些吵翻天的社會議題早已與我們息息相關。更重要的是，背後的劇本，或許你其實早就學過。
+          </p>
+          <p class="manifesto-closer">
+            <span class="closer-sub">別只當滑過新聞的局外人。</span>
+            <span class="closer-mark">學好公民，也成為公民。</span>
+          </p>
+        `;
+    }
+
     $('trackHint').textContent = isElective
       ? '目前位於「選修進階專區」：聚焦總經貨幣、釋憲法理、國際局勢與社會階層，適合高三與分科深度思辨。'
       : '目前位於「必修基礎區」：從日常新聞拆解公民核心概念，適合高一高二與學測打底。';
@@ -183,9 +213,10 @@
 
     const latest = trackArticles.find((a) => a.isCurrentWeek);
     if (latest?.weekLabel) {
-      $('tickerMeta').textContent = `${latest.weekLabel} // ${isElective ? 'ELECTIVE DESK' : 'WEEKLY BRIEFING'}`;
+      const cleanWeek = String(latest.weekLabel).replace(/^選修精選｜/, '');
+      $('tickerMeta').textContent = `${cleanWeek} // ${isElective ? 'ELECTIVE DESK' : 'WEEKLY BRIEFING'}`;
     }
-    $('lastUpdatedTag').textContent = `UPDATED ${state.articlesPayload?.lastUpdated || '—'}`;
+    $('lastUpdatedTag').textContent = `UPDATED ${state.articlesPayload?.lastUpdated || '2026-12-28'}`;
   }
 
   function renderDomainBlocks() {
