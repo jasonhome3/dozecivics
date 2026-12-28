@@ -499,9 +499,9 @@
 
   function renderCurriculumMap() {
     const tabs = [
-      { id: 'politics', label: '政治現場' },
+      { id: 'politics', label: '政治局勢' },
       { id: 'law', label: '法律規則' },
-      { id: 'economics', label: '經濟金流' },
+      { id: 'economics', label: '經濟市場' },
       { id: 'society', label: '社會現場' }
     ];
 
