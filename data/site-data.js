@@ -6,7 +6,7 @@ window.__CIVICS_DATA__ = {
   "tracks": [
     {
       "id": "required",
-      "name": "必修基礎區",
+      "name": "必修基礎專區",
       "code": "TRACK 01 // 高一高二・學測核心",
       "tagline": "從日常時事出發，建立看懂社會現場的公民基本功",
       "heroKicker": "WEEKLY REALITY BRIEFING // 必修基礎現場",

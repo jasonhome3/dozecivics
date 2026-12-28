@@ -156,7 +156,7 @@
         state.searchQuery = '';
         $('searchInput').value = '';
         renderAll();
-        showToast(nextTrack === 'elective' ? '已進入「選修進階專區」' : '已切換回「必修基礎區」');
+        showToast(nextTrack === 'elective' ? '已進入「選修進階專區」' : '已切換回「必修基礎專區」');
       });
     });
   }
@@ -203,7 +203,7 @@
 
     $('trackHint').textContent = isElective
       ? '目前位於「選修進階專區」：聚焦總經貨幣、釋憲法理、國際局勢與社會階層，適合高三與分科深度思辨。'
-      : '目前位於「必修基礎區」：從日常新聞拆解公民核心概念，適合高一高二與學測打底。';
+      : '目前位於「必修基礎專區」：從日常新聞拆解公民核心概念，適合高一高二與學測打底。';
 
     $('sectorHeading').textContent = isElective ? '選修四大構面，深度拆解' : '先選現場，再看門道';
     $('archiveHeading').textContent = isElective ? '選修事件存檔庫' : '歷週與經典事件存檔庫';
